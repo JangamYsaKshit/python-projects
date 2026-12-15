@@ -3,7 +3,7 @@
 
 
 # DB
-Accounts = []
+Accounts = 
 Transactions = []
 Fraud_Alerts = []
 
