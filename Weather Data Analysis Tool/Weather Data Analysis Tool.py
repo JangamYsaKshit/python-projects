@@ -13,7 +13,7 @@ unique_id = 0
 # Main Menu
 while True:
     print()
-    print("======================================"
+    print("======================================")
     print("       WEATHER DATA ANALYSIS TOOL")
     print("======================================")
     print("1. Add Weather Record")
